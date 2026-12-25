@@ -34,7 +34,7 @@ https://p12.usnlive.com/stream/msnbc.m3u8
 https://p12.usnlive.com/stream/cnn.m3u8
 #EXTINF:-1, tvg-country="US" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Wikimedia-logo.png/500px-Wikimedia-logo.png" group-title="News",One America News Network | OANN (USNOW)
 #EXTVLCOPT:http-referrer=https://usnewson.com/
-https://p9.usnlive.com/stream/oann.m3u8
+https://p10.usnlive.com/stream/oann.m3u8
 #EXTINF:-1, tvg-country="US" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/71/Fox_Weather_logo_%282%29.png" group-title="News",FOX Weather Channel (USNOW)
 #EXTVLCOPT:http-referrer=https://usnewson.com/
 https://247wlive.foxweather.com/stream/index.m3u8
